@@ -1,15 +1,37 @@
-# Your distro. Change anything here, commit, and GitHub Actions builds it.
-# Every option is explained at
-# https://docs.linuxlive.com/spec/reference/
+# Ecclesia OS, made with the linuxlive.com wizard on 2026-12-08.
+# Build it in your own GitHub from https://github.com/Eric-Ness/linuxlive-distro (see README.md)
 schema_version: 1
-name: My Distro          # up to 40 characters; shown in the boot menu and About screen
-version: "0.1"           # keep the quotes
-base: ubuntu             # ubuntu or fedora
-desktop: cinnamon        # gnome, kde or cinnamon
-apps:                    # from Flathub; app ids: https://docs.linuxlive.com/spec/catalog/
+name: "Ecclesia OS"
+version: "Dec2026A"
+base: ubuntu
+desktop: kde
+apps:
   - firefox
+  - libreoffice
   - vlc
+  - steam
+  - heroic
+  - discord
+  - krita
+  - gimp
+  - blender
+  - gcompris
+  - tuxpaint
 branding:
-  wallpaper: assets/wallpaper.png   # PNG, at least 1280x720, with one strong colour
-  logo: assets/logo.png             # square PNG of 128, 256 or 512 pixels
-  accent_color: "#c2185b"           # used by KDE and GNOME; keep the quotes
+  wallpaper: assets/wallpaper.png
+  logo: assets/logo.png
+  accent_color: "#e0661f"
+  splash:
+    script: assets/splash/splash.script
+    images:
+      - assets/splash/bar_bg.png
+      - assets/splash/bar_fill.png
+      - assets/splash/logo.png
+      - assets/splash/dot.png
+settings:
+  dock:
+    - firefox
+    - libreoffice
+    - vlc
+    - steam
+    - discord
