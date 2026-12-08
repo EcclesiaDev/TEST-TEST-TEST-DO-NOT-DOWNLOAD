@@ -4,7 +4,7 @@ schema_version: 1
 name: "Ecclesia OS"
 version: "Dec2026A"
 base: ubuntu
-desktop: kde
+desktop: cinnamon
 apps:
   - firefox
   - libreoffice
@@ -35,3 +35,11 @@ settings:
     - vlc
     - steam
     - discord
+# Your own additions. Scripts and repos run as root; read them before you share the distro.
+scripts:
+  first-login:
+    - scripts/first-login.sh
+repos:
+  - url: https://github.com/B00merang-Project/Windows-7
+    commit: 943b5307b349d3526068be0fa32f7549ee37ab45
+    run: "mkdir -p /usr/share/themes/Windows-7 && cp -r . /usr/share/themes/Windows-7 && rm -rf /usr/share/themes/Windows-7/.git"
